@@ -7,7 +7,7 @@ PureELK recommends Ubuntu 14.04LTS. Simply run the following command on a clean 
 
     curl -s https://raw.githubusercontent.com/pureelk/pureelk/master/pureelk.sh | sudo bash -s install
 
-Once installation is completed. You can access PureELK from a browser using the following address
+Once installation is completed, PureELK can be accessed from a browser using the following address
 
     http://<ubuntu-host-ip>:8080
 
